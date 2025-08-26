@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "superss",
+      "password": "sssuper",
+      "port": 10001,
+      "path": "/ws/superss",
+      "connection_limit": 2,
+      "request_burst": 5,
+      "enabled": true
+    }
+  ],
+  "global": {
+    "method": "aes-256-gcm",
+    "timeout": 300,
+    "fast_open": false,
+    "reuse_port": true
+  }
+}
